@@ -1,5 +1,9 @@
 # EV Charge Flow Card
 
+> [!IMPORTANT]
+> **This repository is archived.** The card now lives in **[Home Hubcasale](https://github.com/hubcasale/home-hubcasale)** (*Schede* module), with the same name `custom:ev-charge-flow-card`, so dashboards don't change.
+> To switch: remove this card (HACS and its resource), install Home Hubcasale, turn on the *Schede* module and reload the page. [Card guide](https://github.com/hubcasale/home-hubcasale/blob/main/docs/schede/ev-charge-flow-card.md).
+
 A Home Assistant Lovelace card for an EV charging session: a rotating power
 gauge (wallbox draw vs. what actually reaches the battery), an energy-flow
 diagram (where that power is coming from) and a small stats grid. One card,
